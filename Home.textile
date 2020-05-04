@@ -1,7 +1,7 @@
 1.配置maven
 （1）maven->conf->setings文件夹
 （2）mirror节点添加，加载资源时在阿里云下载，速度会比较快
-    <mirror>
+    /<mirror/>
       <id>nexus-aliyun</id>
       <mirrorOf>central</mirrorOf>
       <name>Nexus aliyun</name>
